@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hlavní stránka | Herní Portál</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicon.png">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="index.html" class="nav-link active">Domů</a>
+    <a href="wordle.html" class="nav-link">Hrát Wordle</a>
+    <a href="analyza.html" class="nav-link">Analýza Slov</a>
+</nav>
+
+<div class="game-wrapper">
+    <h1>Herní Portál</h1>
+    <p class="lead-text">Vítejte na herním portálu vytvořeném jako závěrečná práce. Vyberte si aktivitu z menu výše.</p>
+
+    <div class="card">
+        <h3>Dostupné aplikace:</h3>
+        <ul>
+            <li><strong>Wordle</strong> – Klasická hra s hádáním 5-písmenných slov.</li>
+            <li><strong>Analýza slov</strong> – Speciální nástroj pro validaci a statistiku textu.</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h3>Aktuální čas na serveru</h3>
+        <p id="live-time">Načítání času...</p>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <p>Tato aplikace je školní projekt pro závěrečnou práci. &copy; 2026</p>
+</footer>
+
+<script>
+    // Ukázka práce s objektem Date pro splnění zadání
+    function updateTime() {
+        const ted = new Date();
+        const formatovanyCas = ted.toLocaleDateString('cs-CZ') + " " + ted.toLocaleTimeString('cs-CZ');
+        const el = document.getElementById('live-time');
+        if(el) el.textContent = formatovanyCas;
+    }
+    setInterval(updateTime, 1000);
+    updateTime();
+</script>
+</body>
+</html>

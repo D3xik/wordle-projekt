@@ -1,0 +1,198 @@
+body {
+    background-color: #121213;
+    color: white;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+/* Navigační menu */
+.navbar {
+    background-color: #1a1a1c;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-bottom: 1px solid #3a3a3c;
+    padding: 10px 0;
+}
+.nav-link {
+    color: #818384;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+}
+.nav-link:hover {
+    color: white;
+}
+.nav-link.active {
+    color: #538d4e;
+    border-bottom: 2px solid #538d4e;
+}
+
+/* Hlavní wrapper */
+.game-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 500px;
+    width: 100%;
+    padding: 20px;
+    flex: 1; /* Tlačí patičku dolů */
+}
+
+h1 {
+    letter-spacing: 3px;
+    border-bottom: 1px solid #3a3a3c;
+    width: 100%;
+    text-align: center;
+    padding-bottom: 10px;
+    margin-top: 10px;
+}
+
+.lead-text {
+    text-align: center;
+    color: #b59f3b;
+    font-size: 1.1rem;
+    line-height: 1.5;
+}
+
+/* Karty pro textový obsah */
+.card {
+    background-color: #1a1a1c;
+    border: 1px solid #3a3a3c;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 15px 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.width-full { width: 100%; }
+
+/* Formuláře */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.form-group label {
+    margin-bottom: 8px;
+    color: #818384;
+}
+.form-group input {
+    background-color: #121213;
+    border: 2px solid #3a3a3c;
+    color: white;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 4px;
+}
+.form-group input:focus {
+    border-color: #538d4e;
+    outline: none;
+}
+
+.result-box {
+    margin-top: 15px;
+    padding: 10px;
+    border-left: 4px solid #538d4e;
+    background-color: #121213;
+}
+
+/* Wordle Mřížka */
+.grid {
+    display: grid;
+    grid-template-rows: repeat(6, 60px);
+    gap: 5px;
+    margin-bottom: 20px;
+}
+.row {
+    display: grid;
+    grid-template-columns: repeat(5, 60px);
+    gap: 5px;
+}
+.cell {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #3a3a3c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    box-sizing: border-box;
+}
+
+/* Virtuální klávesnice */
+.keyboard {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 5px;
+    width: 100%;
+    margin-top: 10px;
+}
+.key {
+    background-color: #818384;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 15px 2px;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+
+/* Barvy stavů */
+.correct { background-color: #538d4e !important; border-color: #538d4e !important; }
+.present { background-color: #b59f3b !important; border-color: #b59f3b !important; }
+.absent { background-color: #3a3a3c !important; border-color: #3a3a3c !important; }
+
+.message-box {
+    height: 40px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffd700;
+    margin: 10px 0;
+    text-align: center;
+}
+.error-text {
+    color: #ff4a4a !important;
+}
+
+/* Tlačítka */
+.reset-button {
+    background-color: #538d4e;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    transition: background-color 0.2s;
+    width: 100%;
+}
+.reset-button:hover {
+    background-color: #6aaa64;
+}
+
+/* Školní patička */
+.site-footer {
+    background-color: #1a1a1c;
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.85rem;
+    color: #818384;
+    border-top: 1px solid #3a3a3c;
+    margin-top: auto;
+}
